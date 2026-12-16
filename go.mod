@@ -50,9 +50,9 @@ require (
 	gopkg.in/evanphx/json-patch.v4 v4.13.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 	k8s.io/api v0.0.0-20261216214329-b72508afbf07
-	k8s.io/apimachinery v0.0.0-20261216213841-4fdb61f4a63e
+	k8s.io/apimachinery v0.0.0-20261216213844-8732ce4f1070
 	k8s.io/client-go v0.0.0-20261216214934-c5caab63b99d
-	k8s.io/component-base v0.0.0-20261208225412-e4ce34760240
+	k8s.io/component-base v0.0.0-20261216220524-b5fb531377b3
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/kms v0.0.0-20261208230850-07b8c25eb412
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603
