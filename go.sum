@@ -240,10 +240,10 @@ gopkg.in/natefinch/lumberjack.v2 v2.2.1/go.mod h1:YD8tP3GAjkrDg1eZH7EGmyESg/lsYs
 gopkg.in/yaml.v3 v3.0.0-20200313102051-9f266ea9e77c/go.mod h1:K4uyk7z7BCEPqu6E+C64Yfv1cQ7kz7rIZviUmN+EgEM=
 gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
 gopkg.in/yaml.v3 v3.0.1/go.mod h1:K4uyk7z7BCEPqu6E+C64Yfv1cQ7kz7rIZviUmN+EgEM=
-k8s.io/api v0.0.0-20261208212703-2a1df66fd425 h1:GefFb6BGIzrkGS1l9hcxcX/vgkmuEx7Z8aS39tU0w9A=
-k8s.io/api v0.0.0-20261208212703-2a1df66fd425/go.mod h1:Z4yWDJ2ts4UemY6mdWIFj1UTC8Fo0/7cxKtFCtXfelw=
-k8s.io/apimachinery v0.0.0-20261208211314-a170227fc539 h1:wSY6XjzYn/HBszIT3cbqcv6uvCIUPpMQPuxbw0v5Pq4=
-k8s.io/apimachinery v0.0.0-20261208211314-a170227fc539/go.mod h1:WMZC8mcvUU57nTfDGof7FK8Ks+iY1uIz5r9MO9vemzY=
+k8s.io/api v0.0.0-20261216214329-b72508afbf07 h1:6umRhP4E5CRmxbXuf4xmBg8IeYfCDXUdtkTlPBYuEF8=
+k8s.io/api v0.0.0-20261216214329-b72508afbf07/go.mod h1:f5vcaDZJ4d4l/0ru9DfnoMl3PgSAlPC0VUyvZaWny9U=
+k8s.io/apimachinery v0.0.0-20261216213841-4fdb61f4a63e h1:6JQAdziWl/Ar9e0d6Jdi1D0Gxg7WvGw7d3w6AClj/xY=
+k8s.io/apimachinery v0.0.0-20261216213841-4fdb61f4a63e/go.mod h1:WMZC8mcvUU57nTfDGof7FK8Ks+iY1uIz5r9MO9vemzY=
 k8s.io/client-go v0.0.0-20261208214401-212e3fc11e88 h1:Kcl+zWAKb2Tu4090+oHZ8wMtExGLaKkPL8cSDwj9hDQ=
 k8s.io/client-go v0.0.0-20261208214401-212e3fc11e88/go.mod h1:yZ4QQFbuil/Ks7BO4l0Aes2+iIIhqo3QjueF07qrDv0=
 k8s.io/component-base v0.0.0-20261208225412-e4ce34760240 h1:0mWYuiNmwgfohqGyds9wW1rKTj4WcVUjDnvfF5ymkBM=

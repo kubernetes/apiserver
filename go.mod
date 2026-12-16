@@ -49,8 +49,8 @@ require (
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/evanphx/json-patch.v4 v4.13.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
-	k8s.io/api v0.0.0-20261208212703-2a1df66fd425
-	k8s.io/apimachinery v0.0.0-20261208211314-a170227fc539
+	k8s.io/api v0.0.0-20261216214329-b72508afbf07
+	k8s.io/apimachinery v0.0.0-20261216213841-4fdb61f4a63e
 	k8s.io/client-go v0.0.0-20261208214401-212e3fc11e88
 	k8s.io/component-base v0.0.0-20261208225412-e4ce34760240
 	k8s.io/klog/v2 v2.140.0
